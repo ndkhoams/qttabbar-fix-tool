@@ -1,0 +1,3 @@
+# Runtime uses Python standard library only (tkinter, winreg, ctypes).
+# Install PyInstaller only when building the standalone .exe:
+pyinstaller>=6.0
